@@ -40,11 +40,6 @@ Agro is a Laravel-based agricultural management dashboard designed to help organ
   <img src="screenshots/users.png" alt="Users" >
 </p>
 
-```md
-![Dashboard](screenshots/login.png)
-![Livestock](screenshots/new-farmer.png)
-```
-
 ## Features
 
 ### Dashboard
