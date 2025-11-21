@@ -6,6 +6,40 @@ Agro is a Laravel-based agricultural management dashboard designed to help organ
 
 ## Screenshots
 
+
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="Dashboard" >
+</p>
+
+<p align="center">
+  <img src="screenshots/login.png" alt="Login" >
+</p>
+
+<p align="center">
+  <img src="screenshots/new-farmer.png" alt="New Farmer" >
+</p>
+
+<p align="center">
+  <img src="screenshots/farmers.png" alt="Farmers" >
+</p>
+
+<p align="center">
+  <img src="screenshots/fields.png" alt="Fields" >
+</p>
+
+<p align="center">
+  <img src="screenshots/new-field.png" alt="New Field" >
+</p>
+
+<p align="center">
+  <img src="screenshots/new-user.png" alt="New User" >
+</p>
+
+
+<p align="center">
+  <img src="screenshots/users.png" alt="Users" >
+</p>
+
 ```md
 ![Dashboard](screenshots/login.png)
 ![Livestock](screenshots/new-farmer.png)
@@ -109,7 +143,7 @@ The project uses a MySQL Database, and the migration files are in app/database/m
 
 ```bash
 # Clone the project
-git clone https://github.com/duncanmudulo/agro.git
+git clone https://github.com/mudulo/agro.git
 
 cd agro/app
 
